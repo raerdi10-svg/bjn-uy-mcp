@@ -1,0 +1,21 @@
+{
+  "name": "bjn-uy-mcp",
+  "version": "1.0.0",
+  "description": "Servidor MCP para jurisprudencia uruguaya desde BJN - Poder Judicial (Centro de Información Oficial)",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "agents": "^0.0.94",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241022.0",
+    "typescript": "^5.5.2",
+    "wrangler": "^3.80.0"
+  }
+}
